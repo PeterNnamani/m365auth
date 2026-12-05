@@ -4,7 +4,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Sign in to your account",
   description:
-    "An independent demo of Microsoft identity verification for an application.",
+    "Sign in to your account to access Microsoft 365 services and applications.",
 };
 
 export default function RootLayout({
