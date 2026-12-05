@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sign in | Office365AuthSecure",
+  title: "Sign in to your account",
   description:
     "An independent demo of Microsoft identity verification for an application.",
 };
